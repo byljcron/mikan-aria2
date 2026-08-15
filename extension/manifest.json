@@ -1,0 +1,49 @@
+{
+  "manifest_version": 2,
+  "name": "Mikan Aria2 下载助手",
+  "version": "1.0.0",
+  "description": "从 mikan.tangbai.cc 推送番剧磁链到本地 aria2，支持指定翻译组整体下载、订阅追更、跳过已下载。",
+  "permissions": [
+    "storage",
+    "http://127.0.0.1/*",
+    "*://mikan.tangbai.cc/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://mikan.tangbai.cc/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "inject.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_action": {
+    "default_title": "Mikan Aria2 下载助手",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "96": "icons/icon96.png"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "mikan-aria2@local",
+      "strict_min_version": "102.0"
+    }
+  },
+  "icons": {
+    "48": "icons/icon48.png",
+    "96": "icons/icon96.png"
+  }
+}

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node / npm（开发工具，非项目依赖）
+node_modules/
+tools/
+
+# 打包产物
+dist/*.xpi
+
+# 系统/编辑器
+.DS_Store
+*.swp
+.idea/
+.vscode/

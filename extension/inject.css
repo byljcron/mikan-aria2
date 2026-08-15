@@ -1,0 +1,40 @@
+.ma-actions {
+    display: inline-flex;
+    gap: 4px;
+    margin-left: 6px;
+    vertical-align: middle;
+}
+.ma-btn {
+    display: inline-block;
+    border: 0;
+    border-radius: 3px;
+    padding: 2px 8px;
+    font-size: 12px;
+    line-height: 18px;
+    cursor: pointer;
+    color: #fff;
+    background: #5b8def;
+    white-space: nowrap;
+}
+.ma-btn:hover { background: #3f74d6; }
+.ma-btn.ma-subscribe { background: #e8930c; }
+.ma-btn.ma-subscribe:hover { background: #cf800a; }
+.ma-btn:disabled { background: #aaa; cursor: wait; }
+.ma-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 32px;
+    transform: translateX(-50%);
+    background: rgba(20, 20, 20, 0.88);
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    z-index: 999999;
+    max-width: 80vw;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+    pointer-events: none;
+}
+.ma-panel-btn {
+    margin-left: 8px;
+}

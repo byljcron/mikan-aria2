@@ -1,0 +1,23 @@
+# Mikan Aria2 助手生成的 aria2 配置
+# 若想手动调整，请编辑后重启 aria2 服务
+enable-rpc=true
+rpc-listen-all=false
+rpc-listen-port=6800
+rpc-secret=__RPC_SECRET__
+dir=__DOWNLOAD_ROOT__
+continue=true
+max-concurrent-downloads=5
+max-connection-per-server=16
+min-split-size=10M
+split=16
+seed-ratio=1.0
+seed-time=0
+bt-enable-lpd=true
+enable-dht=true
+enable-dht6=false
+# 保存种子元数据：磁链任务重启后直接续传，无需重新联网获取元数据
+bt-save-metadata=true
+bt-load-saved-metadata=true
+save-session=__HOME__/.aria2/aria2.session
+save-session-interval=30
+input-file=__HOME__/.aria2/aria2.session
