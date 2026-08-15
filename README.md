@@ -1,5 +1,5 @@
 # Mikan Aria2 下载助手
-
+deepseek,nb！
 从 [mikan.tangbai.cc](https://mikan.tangbai.cc/)（蜜柑计划镜像）抓取番剧磁链，推送到本地 aria2 下载。支持：
 
 - **指定翻译组整体下载**：一键把某个番剧某个翻译组已发布的所有集数加入 aria2。
